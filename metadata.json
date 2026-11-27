@@ -1,0 +1,6 @@
+{
+  "name": "QuickSolve Tools",
+  "description": "QuickSolve Tools — Free Online Calculators & Everyday Tools. Fast, accurate calculators for Age, Percentage, BMI, Word & Character Counters, Date, Loan, Discount, Unit Converter, and Tip.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
